@@ -9,7 +9,7 @@ I build, scale, and retain tech communities. After growing large Web3 and consum
   
 - 📈 **FriendnPal:** Lifted active participation from **17% to 60%** by redesigning first-week onboarding and peer routing.
 
-- 🛠️ **Tech Ignite 2024:** Coordinated an in-person developer event for **500+ builders**.
+- 🛠️ **Tech Ignite 2024:** Coordinated an in-person developer event for **500+ developers**.
 - ⚖️ **AI Governance:** Built **24,000+ readers** and ranked **#1 in AI Governance on LinkedIn Nigeria** (Favikon).
 
 
