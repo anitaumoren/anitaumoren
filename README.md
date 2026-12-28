@@ -9,8 +9,8 @@ I build, scale, and manage tech communities. After growing Web3 and consumer com
 - **AI Governance:** Built a 24,000+ reader audience and ranked #1 in AI Governance on LinkedIn Nigeria (Favikon).
 
 ## How I Work
-- **Developer Onboarding:** Testing quickstarts and the first 15 minutes of setup across docs, Discord, and GitHub to spot where new users get stuck, using my **MAP** framework (Message, Access, Path).
-- **Retention & Contributor Paths:** Building peer-support rituals and clear next steps so members stay active after week one, using my **SPARK** framework (Start simple, Prompt early, Anchor roles, Rewards, Keep it predictable).
+- **Developer Onboarding:** Testing quickstarts and the first 15 minutes of setup across docs, Discord, and GitHub to spot where new users get stuck.
+- **Retention & Contributor Paths:** Building peer-support rituals and clear next steps so members stay active after week one.
 - **Governance & Guardrails:** Writing `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and safe-use guidelines that protect both teams and contributors.
 - **Community Ops & Automation:** Configuring Discord AutoMod, MEE6, Octavia, and CommunityOne alongside GitHub Issues and Discussions under a **Flagged, Not Fired** rule (human review before bans or closures).
 - **Product Feedback Loops:** Reading API/SDK logs, tracking recurring setup friction, and passing structured bug and UX patterns back to product and engineering teams.
